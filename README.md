@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./SIMPL%20Alarm%20Black%20.png" width="420" alt="SIMPL Alarm">
+<img src="./SIMPL-Alarm-Stacked-Dark-Transparent.png" width="240" alt="SIMPL Alarm">
 
 # SIMPL [Alarm](https://github.com/nicocolachanel/SIMPL-Alarm-Releases/releases)
 
