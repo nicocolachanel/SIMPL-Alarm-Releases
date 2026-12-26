@@ -2,8 +2,6 @@
 
 <img src="./SIMPL-Alarm-Stacked-Dark-Transparent.png" width="240" alt="SIMPL Alarm">
 
-# SIMPL [Alarm](https://github.com/nicocolachanel/SIMPL-Alarm-Releases/releases)
-
 ### Because apparently, five alarms still aren't enough.
 
 Keep your phone by the bed. Put an NFC tag in the bathroom. Get up and scan it to stop the alarm.
