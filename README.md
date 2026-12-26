@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./simpl-alarm.png" width="88" height="88" alt="SIMPL Alarm clock">
+<img src="./SIMPL Alarm Black.png" width="88" height="88" alt="SIMPL Alarm clock">
 
 # SIMPL [Alarm](https://github.com/nicocolachanel/SIMPL-Alarm-Releases/releases)
 
