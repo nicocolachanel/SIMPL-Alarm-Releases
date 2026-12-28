@@ -22,6 +22,12 @@ Keep your phone by the bed. Put an NFC tag in the bathroom. Get up and scan it t
 
 *Requires an Android phone with NFC and a compatible tag, sticker or card.*
 
+<p align="center">
+  <img src="home-light.png" width="31%" alt="Home">
+  <img src="new-alarm.png" width="31%" alt="New Alarm">
+  <img src="pairing.png" width="31%" alt="NFC Pairing">
+</p>
+
 ## Features
 
 </div>
@@ -46,8 +52,11 @@ Keep your phone by the bed. Put an NFC tag in the bathroom. Get up and scan it t
 Keep a backup alarm for important mornings while testing the beta.
 
 </details>
-
-<div align="center">
+<p align="center">
+  <img src="home-dark.png" width="31%" alt="Dark Mode">
+  <img src="ringing.png" width="31%" alt="Ringing Alarm">
+  <img src="settings.png" width="31%" alt="Settings">
+</p>
 
 ## Feedback
 
